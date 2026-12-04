@@ -21,8 +21,9 @@ export ONEPANEL_API_KEY=<panel → Settings → API Interface>
 
 Nothing else reads that file — not the official skill, not this one — so `1panel.mjs` is the way
 in. If a call fails with `Missing ONEPANEL_API_KEY`, the file is absent or the variable name is
-misspelled; `node scripts/1panel.mjs sign` prints the headers it would send and is the fastest
-check. `ONEPANEL_ENV_FILE=<path>` points the loader at a different file.
+misspelled. Set `ONEPANEL_ENV_FILE` to use a different file; see `.env.example` for the format.
+Do not read or print API key values; let the loader access the credential file.
+Do not print signed headers when diagnosing credential issues.
 
 ## Nothing here is mechanically enforced
 
